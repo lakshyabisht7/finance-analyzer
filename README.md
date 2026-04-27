@@ -26,7 +26,7 @@ The goal of this project was to understand how a basic desktop application can s
 
 ## Why I built this
 
-I wanted to move beyond basic programs and try building something that combines UI, database, and data visualization. This project helped me understand how different parts of an application work together.
+I built this project to understand how a real application handles user input, stores data, and generates useful insights from it. This project helped me understand how different parts of an application work together.
 
 ## Limitations
 
